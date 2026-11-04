@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-f8c34350fe.bmgxk.cn/sitemap.xml
